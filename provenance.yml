@@ -8,11 +8,17 @@ artifacts:
   a2a/criteo-agent-card.json:
     method: unknown
     evidence: no authorship recorded
+  agent-payments/criteo-agent-payments.yml:
+    method: unknown
+    evidence: no authorship recorded
   agentic-access/criteo-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
   authentication/criteo-authentication.yml:
     method: searched
+    evidence: declared in the artifact
+  billing-api/criteo-billing-api.yml:
+    method: derived
     evidence: declared in the artifact
   capabilities/criteo-capability-edges.yml:
     method: unknown
@@ -89,6 +95,9 @@ artifacts:
   heartbeat/2026-11-20.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -98,7 +107,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -170,12 +179,21 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/criteo-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
   llms/criteo-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
+  marketplaces/criteo-marketplaces.yml:
+    method: searched
+    evidence: declared in the artifact
   mcp/criteo-mcp-tools-list.json:
     method: unknown
     evidence: no authorship recorded
@@ -295,6 +313,9 @@ artifacts:
     evidence: declared in the artifact
   plans/criteo-plans-pricing.yml:
     method: searched
+    evidence: declared in the artifact
+  price-history/criteo-price-history.yml:
+    method: derived
     evidence: declared in the artifact
   privacy/criteo-privacy-policy.yml:
     method: harvested
